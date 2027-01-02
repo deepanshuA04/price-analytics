@@ -1,140 +1,138 @@
 sku,collection_date,title,category_name,current_price,category_median_price,premium_to_category_median,category_price_rank,category_sku_count
-5ee94540d0749ea0,2027-01-01,The Past Never Ends,Mystery,58.97,25.145,1.3452,1,32
-49b24c6a41b82bd2,2027-01-01,Boar Island (Anna Pigeon #19),Mystery,58.4,25.145,1.3225,2,32
-b0913e67d38d5ed5,2027-01-01,The No. 1 Ladies' Detective Agency (No. 1 Ladies' Detective Agency #1),Mystery,57.19,25.145,1.2744,3,32
-e7fe3bf2768602cf,2027-01-01,Murder at the 42nd Street Library (Raymond Ambler #1),Mystery,56.97,25.145,1.2657,4,32
-f684a82adc49f011,2027-01-01,1st to Die (Women's Murder Club #1),Mystery,55.22,25.145,1.1961,5,32
-3bc89353f7e3a3cc,2027-01-01,The Last Mile (Amos Decker #2),Mystery,52.65,25.145,1.0939,6,32
-20789fb17b423c4c,2027-01-01,The Bachelor Girl's Guide to Murder (Herringford and Watts Mysteries #1),Mystery,51.67,25.145,1.0549,7,32
-54fc03f1e1d355db,2027-01-01,The Diary of a Young Girl,Nonfiction,62.97,32.44,0.9411,1,110
-60376aa71be66083,2027-01-01,The Man Who Mistook His Wife for a Hat and Other Clinical Tales,Nonfiction,62.5,32.44,0.9266,2,110
-b830685072fa871f,2027-01-01,"Unstuffed: Decluttering Your Home, Mind, and Soul",Nonfiction,60.84,32.44,0.8755,3,110
-4416c474713ec1f5,2027-01-01,A Time of Torment (Charlie Parker #14),Mystery,47.14,25.145,0.8747,8,32
-afa829857f82f99e,2027-01-01,Hamilton: The Revolution,Nonfiction,60.61,32.44,0.8684,4,110
-7980fa06f2b704d8,2027-01-01,"Miracles from Heaven: A Little Girl, Her Journey to Heaven, and Her Amazing Story of Healing",Nonfiction,60.33,32.44,0.8597,5,110
-04e3de7ac35ec5cd,2027-01-01,Between the World and Me,Nonfiction,59.83,32.44,0.8443,6,110
-a7c3f1010d64799a,2027-01-01,Into the Wild,Nonfiction,59.61,32.44,0.8375,7,110
-b6d3f4f4ee1f6069,2027-01-01,H is for Hawk,Nonfiction,59.43,32.44,0.832,8,110
-e00eb4fd7b871a48,2027-01-01,Sharp Objects,Mystery,45.82,25.145,0.8222,9,32
-da0349a87c8caa2f,2027-01-01,Are We Smart Enough to Know How Smart Animals Are?,Nonfiction,58.15,32.44,0.7925,9,110
-dd003e904727281a,2027-01-01,The Exiled,Mystery,44.69,25.145,0.7773,10,32
-0268f149d014b389,2027-01-01,Travels with Charley: In Search of America,Nonfiction,57.48,32.44,0.7719,10,110
-3a6fb983e2554023,2027-01-01,A Flight of Arrows (The Pathfinders #2),Historical Fiction,55.44,31.509999999999998,0.7594,1,26
-90fa61229261140a,2027-01-01,Tipping the Velvet,Historical Fiction,54.95,31.509999999999998,0.7439,2,26
-c7b5183f4d1d4efe,2027-01-01,The Murder of Roger Ackroyd (Hercule Poirot #4),Mystery,43.56,25.145,0.7324,11,32
-2173a2ce35f6ace1,2027-01-01,"Trespassing Across America: One Man's Epic, Never-Done-Before (and Sort of Illegal) Hike Across the Heartland",Nonfiction,56.18,32.44,0.7318,11,110
-a30b270e25489e5c,2027-01-01,The Electric Pencil: Drawings from Inside State Hospital No. 3,Nonfiction,55.95,32.44,0.7247,12,110
-476c7972e9b41891,2027-01-01,The Last Painting of Sara de Vos,Historical Fiction,53.79,31.509999999999998,0.7071,3,26
-311c0dd0e354a33e,2027-01-01,Everydata: The Misinformation Hidden in the Little Data You Consume Every Day,Nonfiction,54.52,32.44,0.6806,13,110
-15ebd83e53d0391b,2027-01-01,Being Mortal: Medicine and What Matters in the End,Nonfiction,54.5,32.44,0.68,14,110
-cf1aa2fc02a7d1e0,2027-01-01,Abstract City,Nonfiction,54.45,32.44,0.6785,15,110
-41164b8ac02a2c42,2027-01-01,Aristotle and Dante Discover the Secrets of the Universe (Aristotle and Dante Discover the Secrets of the Universe #1),Young Adult,57.6,35.345,0.6297,1,54
-27c5968fe43cc06e,2027-01-01,El Deafo,Sequential Art,59.55,36.56,0.6288,1,75
-e77594ece9b9d1fe,2027-01-01,The Alien Club,Young Adult,57.19,35.345,0.6181,2,54
-fe0f34ebed689381,2027-01-01,In Cold Blood,Nonfiction,52.37,32.44,0.6144,16,110
-df56868afd166557,2027-01-01,"Eat, Pray, Love",Nonfiction,51.96,32.44,0.6017,17,110
-91eb9605998a7c03,2027-01-01,"The Sandman, Vol. 3: Dream Country (The Sandman (volumes) #3)",Sequential Art,58.23,36.56,0.5927,2,75
-fd2337c1b73b686e,2027-01-01,Brave Enough,Nonfiction,51.46,32.44,0.5863,18,110
-bfd5e1701c862ac3,2027-01-01,"Ajin: Demi-Human, Volume 1 (Ajin: Demi-Human #1)",Sequential Art,57.97,36.56,0.5856,3,75
-4a0a276409968a73,2027-01-01,The Guernsey Literary and Potato Peel Pie Society,Historical Fiction,49.79,31.509999999999998,0.5801,4,26
-97b8f130d32e9f4e,2027-01-01,Girl Online On Tour (Girl Online #2),Young Adult,55.68,35.345,0.5753,3,54
-a01f6d368ef64dc5,2027-01-01,"Eaternity: More than 150 Deliciously Easy Vegan Recipes for a Long, Healthy, Satisfied, Joyful Life",Nonfiction,51.06,32.44,0.574,19,110
-6958de044cb28a84,2027-01-01,In the Woods (Dublin Murder Squad #1),Mystery,39.41,25.145,0.5673,12,32
-db84624b151cbe06,2027-01-01,No Love Allowed (Dodge Cove #1),Young Adult,55.07,35.345,0.5581,4,54
-eb0fe24bbc845ecc,2027-01-01,"Giant Days, Vol. 1 (Giant Days #1-4)",Sequential Art,56.64,36.56,0.5492,4,75
-52aa3d79b1cee455,2027-01-01,Very Good Lives: The Fringe Benefits of Failure and the Importance of Imagination,Nonfiction,50.17,32.44,0.5465,20,110
-f08667e4c0458f37,2027-01-01,Spilled Milk: Based on a True Story,Nonfiction,49.84,32.44,0.5364,21,110
-16e843e6b853cc2f,2027-01-01,Lady Renegades (Rebel Belle #3),Young Adult,54.17,35.345,0.5326,5,54
-2a1b3d967cda1da2,2027-01-01,Tell the Wolves I'm Home,Young Adult,53.3,35.345,0.508,6,54
-437d8dea9272d0a9,2027-01-01,The Improbability of Love,Fiction,59.67,39.85,0.4974,1,65
-276dc716b1da8899,2027-01-01,"The Sandman, Vol. 2: The Doll's House (The Sandman (volumes) #2)",Sequential Art,54.69,36.56,0.4959,5,75
-1c89ae5bb804e4de,2027-01-01,I am a Hero Omnibus Volume 1,Sequential Art,54.29,36.56,0.485,6,75
-ad2887ce04583910,2027-01-01,Don't Get Caught,Young Adult,52.48,35.345,0.4848,7,54
-a80f66b254fe9eb3,2027-01-01,Brain on Fire: My Month of Madness,Nonfiction,48.15,32.44,0.4843,22,110
-41fc5dce044f16f5,2027-01-01,Girl in the Blue Coat,Historical Fiction,46.74,31.509999999999998,0.4833,5,26
-df6a7c43faa6732b,2027-01-01,Future Shock (Future Shock #1),Young Adult,52.38,35.345,0.482,8,54
-bff270fe9c86a5a9,2027-01-01,Miller's Valley,Fiction,58.71,39.85,0.4733,2,65
-3b1c02bac2a429e6,2027-01-01,Scott Pilgrim's Precious Little Life (Scott Pilgrim #1),Sequential Art,53.68,36.56,0.4683,7,75
-53a3d11bb568cc8b,2027-01-01,"Saga, Volume 5 (Saga (Collected Editions) #5)",Sequential Art,53.66,36.56,0.4677,8,75
-92275cedf6d8ee15,2027-01-01,"We Are Robin, Vol. 1: The Vigilante Business (We Are Robin #1)",Sequential Art,53.66,36.56,0.4677,8,75
-94bb629a3f6dd00b,2027-01-01,Digital Fortress,Fiction,58.46,39.85,0.467,3,65
-07e6810fd3236bda,2027-01-01,Last One Home (New Beginnings #1),Fiction,58.18,39.85,0.46,4,65
-06f6a57a6d532844,2027-01-01,Kitchens of the Great Midwest,Fiction,58.1,39.85,0.458,5,65
-e2e7b683b4c15b7d,2027-01-01,Catching Jordan (Hundred Oaks),Young Adult,51.49,35.345,0.4568,9,54
-a10c7515834240f3,2027-01-01,Lowriders to the Center of the Earth (Lowriders in Space #2),Sequential Art,52.74,36.56,0.4426,10,75
-de4b403cb629a29f,2027-01-01,Glory over Everything: Beyond The Kitchen House,Historical Fiction,45.32,31.509999999999998,0.4383,6,26
-c65c25d990fc7025,2027-01-01,"Exit, Pursued by a Bear",Young Adult,50.68,35.345,0.4339,10,54
-2e40333991f56f45,2027-01-01,For the Love: Fighting for Grace in a World of Impossible Standards,Nonfiction,46.39,32.44,0.43,23,110
-4e78f06160b717ac,2027-01-01,Finding God in the Ruins: How God Redeems Pain,Nonfiction,46.32,32.44,0.4279,24,110
-5faefdc861684eb1,2027-01-01,"The Sandman, Vol. 1: Preludes and Nocturnes (The Sandman (volumes) #1)",Sequential Art,52.1,36.56,0.4251,11,75
-4c8b7540409da4ac,2027-01-01,Swell: A Year of Waves,Nonfiction,46.22,32.44,0.4248,25,110
-1246e4ffeb5ac4ea,2027-01-01,Let's Pretend This Never Happened: A Mostly True Memoir,Nonfiction,46.2,32.44,0.4242,26,110
-15f415d436888b2d,2027-01-01,"Black Butler, Vol. 1 (Black Butler #1)",Sequential Art,51.84,36.56,0.4179,12,75
-45045146dbf7b009,2027-01-01,Isla and the Happily Ever After (Anna and the French Kiss #3),Young Adult,50.11,35.345,0.4177,11,54
-1c0a38899c82b60a,2027-01-01,"Death Note, Vol. 5: Whiteout (Death Note #5)",Sequential Art,50.99,36.56,0.3947,13,75
-759ee7d059b1beb8,2027-01-01,Why Save the Bankers?: And Other Essays on Our Economic and Political Crisis,Nonfiction,45.11,32.44,0.3906,27,110
-746029796363aa51,2027-01-01,Nightstruck: A Novel,Young Adult,48.84,35.345,0.3818,12,54
-ff6bb30dd0c482a6,2027-01-01,The Husband's Secret,Fiction,54.75,39.85,0.3739,6,65
-c6ca293d4810e0d5,2027-01-01,The Dinner Party,Fiction,54.51,39.85,0.3679,7,65
-c039f5aceb093537,2027-01-01,Most Wanted,Mystery,34.05,25.145,0.3541,13,32
-aba2db9afb1469c7,2027-01-01,Until Friday Night (The Field Party #1),Young Adult,47.78,35.345,0.3518,13,54
-c5f91eb481427dc5,2027-01-01,When I'm Gone,Fiction,53.74,39.85,0.3486,8,65
-bbf1ea50be8008ab,2027-01-01,I Will Find You,Nonfiction,43.67,32.44,0.3462,28,110
-ba54932df84e8cea,2027-01-01,Library of Souls (Miss Peregrine’s Peculiar Children #3),Young Adult,47.58,35.345,0.3462,14,54
-09b6cc87e62c2c58,2027-01-01,Danganronpa Volume 1,Sequential Art,49.21,36.56,0.346,14,75
-85b2176b3b194030,2027-01-01,Robin War,Sequential Art,49.21,36.56,0.346,14,75
-e75f3ae1da1cc652,2027-01-01,"Will Grayson, Will Grayson (Will Grayson, Will Grayson)",Young Adult,47.19,35.345,0.3351,15,54
-b63ea3f7a57ae099,2027-01-01,Stars Above (The Lunar Chronicles #4.5),Young Adult,47.02,35.345,0.3303,16,54
-8d455c7539795d2a,2027-01-01,"We Love You, Charlie Freeman",Fiction,52.44,39.85,0.3159,9,65
-8ec14b1576cb7cb5,2027-01-01,The Power of Now: A Guide to Spiritual Enlightenment,Nonfiction,42.61,32.44,0.3135,29,110
-11809b1d323b3057,2027-01-01,orange: The Complete Collection 1 (orange: The Complete Collection #1),Sequential Art,47.99,36.56,0.3126,16,75
-830fb3967c74866d,2027-01-01,Shtum,Fiction,52.25,39.85,0.3112,10,65
-ffdc825785c0ede8,2027-01-01,Art Ops Vol. 1,Sequential Art,47.93,36.56,0.311,17,75
-edb3097e71330040,2027-01-01,Finders Keepers (Bill Hodges Trilogy #2),Fiction,52.22,39.85,0.3104,11,65
-34c0d7c4ee5650af,2027-01-01,The Year of Magical Thinking,Nonfiction,42.51,32.44,0.3104,30,110
-c82a3e358c773c73,2027-01-01,"Rat Queens, Vol. 3: Demons (Rat Queens (Collected Editions) #11-15)",Sequential Art,47.76,36.56,0.3063,18,75
-c6a29d6df8de968c,2027-01-01,Furiously Happy: A Funny Book About Horrible Things,Nonfiction,42.03,32.44,0.2956,31,110
-d4a29356fc992879,2027-01-01,It's Never Too Late to Begin Again: Discovering Creativity and Meaning at Midlife and Beyond,Nonfiction,42.03,32.44,0.2956,31,110
-d01ac97e2b8947c2,2027-01-01,The Murder That Never Was (Forensic Instincts #5),Fiction,51.51,39.85,0.2926,12,65
-081305e6df719dff,2027-01-01,The Testament of Mary,Fiction,51.42,39.85,0.2903,13,65
-cedf82b5086e4691,2027-01-01,The Natural History of Us (The Fine Art of Pretending #2),Young Adult,45.59,35.345,0.2899,17,54
-c9782ad2a0ed9331,2027-01-01,Crazy Rich Asians (Crazy Rich Asians #1),Fiction,51.4,39.85,0.2898,14,65
-3e42ac0f4d43320f,2027-01-01,The New Guy (and Other Senior Year Distractions),Young Adult,45.56,35.345,0.289,18,54
-87b0615b6e1f4d7b,2027-01-01,Spark Joy: An Illustrated Master Class on the Art of Organizing and Tidying Up,Nonfiction,41.7,32.44,0.2855,33,110
-8fff1084aa085a13,2027-01-01,"Fruits Basket, Vol. 4 (Fruits Basket #4)",Sequential Art,46.88,36.56,0.2823,19,75
-d170b5a0da46380e,2027-01-01,"Unseen City: The Majesty of Pigeons, the Discreet Charm of Snails & Other Wonders of the Urban Wilderness",Nonfiction,41.56,32.44,0.2811,34,110
-860318b8e244f39c,2027-01-01,Black Flags: The Rise of ISIS,Nonfiction,41.55,32.44,0.2808,35,110
-4f283dfcbeccc0d4,2027-01-01,The High Mountains of Portugal,Fiction,50.95,39.85,0.2785,15,65
-3cdca3b4a93980f5,2027-01-01,"Rat Queens, Vol. 1: Sass & Sorcery (Rat Queens (Collected Editions) #1-5)",Sequential Art,46.72,36.56,0.2779,20,75
-6957f44c3847a760,2027-01-01,Soumission,Fiction,50.86,39.85,0.2763,16,65
-b69c852e7e3956af,2027-01-01,When Breath Becomes Air,Nonfiction,41.38,32.44,0.2756,36,110
-89cad3f37c9ce226,2027-01-01,"Rise of the Rocket Girls: The Women Who Propelled Us, from Missiles to the Moon to Mars",Nonfiction,41.27,32.44,0.2722,37,110
-0651062381f0636a,2027-01-01,The Regional Office Is Under Attack!,Fiction,50.63,39.85,0.2705,17,65
-4c28def39d850cdf,2027-01-01,Worlds Elsewhere: Journeys Around Shakespeare’s Globe,Nonfiction,40.87,32.44,0.2599,38,110
-384c7d41d5ffe9d1,2027-01-01,"Girl, Interrupted",Nonfiction,40.7,32.44,0.2546,39,110
-b12b89017878a60d,2027-01-01,Private Paris (Private #10),Fiction,49.94,39.85,0.2532,18,65
-6514add13c82b115,2027-01-01,The Tumor,Nonfiction,40.64,32.44,0.2528,40,110
-8ceb5c6aed2c5f8b,2027-01-01,While You Were Mine,Historical Fiction,39.43,31.509999999999998,0.2513,7,26
-cb65e49993db9a93,2027-01-01,Notes from a Small Island (Notes From a Small Island #1),Nonfiction,40.41,32.44,0.2457,41,110
-a2475a245c9907c4,2027-01-01,Smarter Faster Better: The Secrets of Being Productive in Life and Business,Nonfiction,40.38,32.44,0.2448,42,110
-a9d7b75461084a26,2027-01-01,11/22/63,Fiction,49.36,39.85,0.2386,19,65
-50d5a7b861ed1c54,2027-01-01,Tell Me Three Things,Young Adult,43.47,35.345,0.2299,19,54
-0ce8075fab4a2b5b,2027-01-01,Legend (Legend #1),Young Adult,43.44,35.345,0.229,20,54
-1c929cfd16b71907,2027-01-01,Scarlett Epstein Hates It Here,Young Adult,43.16,35.345,0.2211,21,54
-63343e287971bb0c,2027-01-01,A Paris Apartment,Historical Fiction,38.36,31.509999999999998,0.2174,8,26
-460089f796fb3f82,2027-01-01,"Lumberjanes, Vol. 2: Friendship to the Max (Lumberjanes #5-8)",Sequential Art,44.46,36.56,0.2161,21,75
-acd86a5426e21ca0,2027-01-01,The Gutsy Girl: Escapades for Your Life of Epic Adventure,Nonfiction,39.03,32.44,0.2031,43,110
-4f6985aca357ae09,2027-01-01,"Grayson, Vol 3: Nemesis (Grayson #3)",Sequential Art,43.96,36.56,0.2024,22,75
-ad84f18659e6bfe2,2027-01-01,The Firm,Fiction,47.53,39.85,0.1927,20,65
-209adad1015af86f,2027-01-01,The Omnivore's Dilemma: A Natural History of Four Meals,Nonfiction,38.69,32.44,0.1927,44,110
-984b3b6e7479b571,2027-01-01,Golden (Heart of Dread #3),Young Adult,41.95,35.345,0.1869,22,54
-60369d96b7b80869,2027-01-01,Where She Went (If I Stay #2),Young Adult,41.91,35.345,0.1857,23,54
-d5f5a122a593b580,2027-01-01,"Fruits Basket, Vol. 3 (Fruits Basket #3)",Sequential Art,43.33,36.56,0.1852,23,75
-6fe02600f322a0a9,2027-01-01,"Hawkeye, Vol. 1: My Life as a Weapon (Hawkeye #1)",Sequential Art,43.2,36.56,0.1816,24,75
-b6ee99bcf06fc91f,2027-01-01,"Lumberjanes, Vol. 1: Beware the Kitten Holy (Lumberjanes #1-4)",Sequential Art,42.74,36.56,0.169,25,75
-7186241e043de5dc,2027-01-01,Chernobyl 01:23:40: The Incredible True Story of the World's Worst Nuclear Disaster,Nonfiction,37.76,32.44,0.164,45,110
-e6635f5b0a2c78db,2027-01-01,The Invention of Wings,Historical Fiction,36.54,31.509999999999998,0.1596,9,26
-5bc1fbccfbf2355c,2027-01-01,The Art of Not Breathing,Young Adult,40.88,35.345,0.1566,24,54
-6a57286a8890d8c5,2027-01-01,The Jazz of Physics: The Secret Link Between Music and the Structure of the Universe,Nonfiction,37.38,32.44,0.1523,46,110
-9707989a439757b4,2027-01-01,Prodigy: The Graphic Novel (Legend: The Graphic Novel #2),Sequential Art,42.07,36.56,0.1507,26,75
-dd047728de72ad62,2027-01-01,The Artist's Way: A Spiritual Path to Higher Creativity,Nonfiction,37.32,32.44,0.1504,47,110
+49b24c6a41b82bd2,2027-01-02,Boar Island (Anna Pigeon #19),Mystery,58.47,25.14,1.3258,1,32
+5ee94540d0749ea0,2027-01-02,The Past Never Ends,Mystery,58.24,25.14,1.3166,2,32
+b0913e67d38d5ed5,2027-01-02,The No. 1 Ladies' Detective Agency (No. 1 Ladies' Detective Agency #1),Mystery,57.01,25.14,1.2677,3,32
+e7fe3bf2768602cf,2027-01-02,Murder at the 42nd Street Library (Raymond Ambler #1),Mystery,56.88,25.14,1.2625,4,32
+3bc89353f7e3a3cc,2027-01-02,The Last Mile (Amos Decker #2),Mystery,54.65,25.14,1.1738,5,32
+f684a82adc49f011,2027-01-02,1st to Die (Women's Murder Club #1),Mystery,54.2,25.14,1.1559,6,32
+20789fb17b423c4c,2027-01-02,The Bachelor Girl's Guide to Murder (Herringford and Watts Mysteries #1),Mystery,51.63,25.14,1.0537,7,32
+54fc03f1e1d355db,2027-01-02,The Diary of a Young Girl,Nonfiction,62.97,32.269999999999996,0.9513,1,110
+60376aa71be66083,2027-01-02,The Man Who Mistook His Wife for a Hat and Other Clinical Tales,Nonfiction,62.5,32.269999999999996,0.9368,2,110
+afa829857f82f99e,2027-01-02,Hamilton: The Revolution,Nonfiction,60.89,32.269999999999996,0.8869,3,110
+7980fa06f2b704d8,2027-01-02,"Miracles from Heaven: A Little Girl, Her Journey to Heaven, and Her Amazing Story of Healing",Nonfiction,60.8,32.269999999999996,0.8841,4,110
+4416c474713ec1f5,2027-01-02,A Time of Torment (Charlie Parker #14),Mystery,46.96,25.14,0.8679,8,32
+b830685072fa871f,2027-01-02,"Unstuffed: Decluttering Your Home, Mind, and Soul",Nonfiction,60.22,32.269999999999996,0.8661,5,110
+e00eb4fd7b871a48,2027-01-02,Sharp Objects,Mystery,46.31,25.14,0.8421,9,32
+a7c3f1010d64799a,2027-01-02,Into the Wild,Nonfiction,59.14,32.269999999999996,0.8327,6,110
+04e3de7ac35ec5cd,2027-01-02,Between the World and Me,Nonfiction,59.05,32.269999999999996,0.8299,7,110
+dd003e904727281a,2027-01-02,The Exiled,Mystery,45.19,25.14,0.7975,10,32
+da0349a87c8caa2f,2027-01-02,Are We Smart Enough to Know How Smart Animals Are?,Nonfiction,57.64,32.269999999999996,0.7862,8,110
+b6d3f4f4ee1f6069,2027-01-02,H is for Hawk,Nonfiction,57.47,32.269999999999996,0.7809,9,110
+0268f149d014b389,2027-01-02,Travels with Charley: In Search of America,Nonfiction,57.34,32.269999999999996,0.7769,10,110
+3a6fb983e2554023,2027-01-02,A Flight of Arrows (The Pathfinders #2),Historical Fiction,55.62,31.340000000000003,0.7747,1,26
+c7b5183f4d1d4efe,2027-01-02,The Murder of Roger Ackroyd (Hercule Poirot #4),Mystery,44.52,25.14,0.7709,11,32
+476c7972e9b41891,2027-01-02,The Last Painting of Sara de Vos,Historical Fiction,54.8,31.340000000000003,0.7486,2,26
+2173a2ce35f6ace1,2027-01-02,"Trespassing Across America: One Man's Epic, Never-Done-Before (and Sort of Illegal) Hike Across the Heartland",Nonfiction,56.1,32.269999999999996,0.7385,11,110
+90fa61229261140a,2027-01-02,Tipping the Velvet,Historical Fiction,54.44,31.340000000000003,0.7371,3,26
+a30b270e25489e5c,2027-01-02,The Electric Pencil: Drawings from Inside State Hospital No. 3,Nonfiction,55.9,32.269999999999996,0.7323,12,110
+15ebd83e53d0391b,2027-01-02,Being Mortal: Medicine and What Matters in the End,Nonfiction,54.96,32.269999999999996,0.7031,13,110
+311c0dd0e354a33e,2027-01-02,Everydata: The Misinformation Hidden in the Little Data You Consume Every Day,Nonfiction,54.79,32.269999999999996,0.6979,14,110
+df56868afd166557,2027-01-02,"Eat, Pray, Love",Nonfiction,53.43,32.269999999999996,0.6557,15,110
+cf1aa2fc02a7d1e0,2027-01-02,Abstract City,Nonfiction,53.11,32.269999999999996,0.6458,16,110
+41164b8ac02a2c42,2027-01-02,Aristotle and Dante Discover the Secrets of the Universe (Aristotle and Dante Discover the Secrets of the Universe #1),Young Adult,58.48,35.665,0.6397,1,54
+bfd5e1701c862ac3,2027-01-02,"Ajin: Demi-Human, Volume 1 (Ajin: Demi-Human #1)",Sequential Art,58.44,36.43,0.6042,1,75
+e77594ece9b9d1fe,2027-01-02,The Alien Club,Young Adult,57.19,35.665,0.6035,2,54
+91eb9605998a7c03,2027-01-02,"The Sandman, Vol. 3: Dream Country (The Sandman (volumes) #3)",Sequential Art,58.4,36.43,0.6031,2,75
+a01f6d368ef64dc5,2027-01-02,"Eaternity: More than 150 Deliciously Easy Vegan Recipes for a Long, Healthy, Satisfied, Joyful Life",Nonfiction,51.45,32.269999999999996,0.5944,17,110
+27c5968fe43cc06e,2027-01-02,El Deafo,Sequential Art,57.92,36.43,0.5899,3,75
+fd2337c1b73b686e,2027-01-02,Brave Enough,Nonfiction,51.13,32.269999999999996,0.5844,18,110
+fe0f34ebed689381,2027-01-02,In Cold Blood,Nonfiction,51.04,32.269999999999996,0.5817,19,110
+4a0a276409968a73,2027-01-02,The Guernsey Literary and Potato Peel Pie Society,Historical Fiction,49.2,31.340000000000003,0.5699,4,26
+52aa3d79b1cee455,2027-01-02,Very Good Lives: The Fringe Benefits of Failure and the Importance of Imagination,Nonfiction,50.6,32.269999999999996,0.568,20,110
+eb0fe24bbc845ecc,2027-01-02,"Giant Days, Vol. 1 (Giant Days #1-4)",Sequential Art,57.04,36.43,0.5657,4,75
+db84624b151cbe06,2027-01-02,No Love Allowed (Dodge Cove #1),Young Adult,55.46,35.665,0.555,3,54
+6958de044cb28a84,2027-01-02,In the Woods (Dublin Murder Squad #1),Mystery,39.05,25.14,0.5533,12,32
+97b8f130d32e9f4e,2027-01-02,Girl Online On Tour (Girl Online #2),Young Adult,54.85,35.665,0.5379,4,54
+f08667e4c0458f37,2027-01-02,Spilled Milk: Based on a True Story,Nonfiction,49.21,32.269999999999996,0.5249,21,110
+16e843e6b853cc2f,2027-01-02,Lady Renegades (Rebel Belle #3),Young Adult,54.22,35.665,0.5203,5,54
+2a1b3d967cda1da2,2027-01-02,Tell the Wolves I'm Home,Young Adult,53.57,35.665,0.502,6,54
+df6a7c43faa6732b,2027-01-02,Future Shock (Future Shock #1),Young Adult,53.52,35.665,0.5006,7,54
+41fc5dce044f16f5,2027-01-02,Girl in the Blue Coat,Historical Fiction,46.76,31.340000000000003,0.492,5,26
+276dc716b1da8899,2027-01-02,"The Sandman, Vol. 2: The Doll's House (The Sandman (volumes) #2)",Sequential Art,54.3,36.43,0.4905,5,75
+a80f66b254fe9eb3,2027-01-02,Brain on Fire: My Month of Madness,Nonfiction,47.94,32.269999999999996,0.4856,22,110
+1c89ae5bb804e4de,2027-01-02,I am a Hero Omnibus Volume 1,Sequential Art,53.96,36.43,0.4812,6,75
+a10c7515834240f3,2027-01-02,Lowriders to the Center of the Earth (Lowriders in Space #2),Sequential Art,53.9,36.43,0.4795,7,75
+53a3d11bb568cc8b,2027-01-02,"Saga, Volume 5 (Saga (Collected Editions) #5)",Sequential Art,53.66,36.43,0.473,8,75
+92275cedf6d8ee15,2027-01-02,"We Are Robin, Vol. 1: The Vigilante Business (We Are Robin #1)",Sequential Art,53.59,36.43,0.471,9,75
+e2e7b683b4c15b7d,2027-01-02,Catching Jordan (Hundred Oaks),Young Adult,52.44,35.665,0.4703,8,54
+437d8dea9272d0a9,2027-01-02,The Improbability of Love,Fiction,58.93,40.17,0.467,1,65
+3b1c02bac2a429e6,2027-01-02,Scott Pilgrim's Precious Little Life (Scott Pilgrim #1),Sequential Art,53.44,36.43,0.4669,10,75
+bff270fe9c86a5a9,2027-01-02,Miller's Valley,Fiction,58.43,40.17,0.4546,2,65
+5faefdc861684eb1,2027-01-02,"The Sandman, Vol. 1: Preludes and Nocturnes (The Sandman (volumes) #1)",Sequential Art,52.96,36.43,0.4537,11,75
+07e6810fd3236bda,2027-01-02,Last One Home (New Beginnings #1),Fiction,58.09,40.17,0.4461,3,65
+94bb629a3f6dd00b,2027-01-02,Digital Fortress,Fiction,57.7,40.17,0.4364,4,65
+ad2887ce04583910,2027-01-02,Don't Get Caught,Young Adult,51.2,35.665,0.4356,9,54
+759ee7d059b1beb8,2027-01-02,Why Save the Bankers?: And Other Essays on Our Economic and Political Crisis,Nonfiction,46.18,32.269999999999996,0.4311,23,110
+2e40333991f56f45,2027-01-02,For the Love: Fighting for Grace in a World of Impossible Standards,Nonfiction,46.15,32.269999999999996,0.4301,24,110
+4c8b7540409da4ac,2027-01-02,Swell: A Year of Waves,Nonfiction,46.14,32.269999999999996,0.4298,25,110
+15f415d436888b2d,2027-01-02,"Black Butler, Vol. 1 (Black Butler #1)",Sequential Art,51.84,36.43,0.423,12,75
+06f6a57a6d532844,2027-01-02,Kitchens of the Great Midwest,Fiction,56.9,40.17,0.4165,5,65
+de4b403cb629a29f,2027-01-02,Glory over Everything: Beyond The Kitchen House,Historical Fiction,44.29,31.340000000000003,0.4132,6,26
+1246e4ffeb5ac4ea,2027-01-02,Let's Pretend This Never Happened: A Mostly True Memoir,Nonfiction,45.46,32.269999999999996,0.4087,26,110
+1c0a38899c82b60a,2027-01-02,"Death Note, Vol. 5: Whiteout (Death Note #5)",Sequential Art,51.3,36.43,0.4082,13,75
+c65c25d990fc7025,2027-01-02,"Exit, Pursued by a Bear",Young Adult,50.14,35.665,0.4059,10,54
+45045146dbf7b009,2027-01-02,Isla and the Happily Ever After (Anna and the French Kiss #3),Young Adult,49.96,35.665,0.4008,11,54
+4e78f06160b717ac,2027-01-02,Finding God in the Ruins: How God Redeems Pain,Nonfiction,44.76,32.269999999999996,0.387,27,110
+c6ca293d4810e0d5,2027-01-02,The Dinner Party,Fiction,55.44,40.17,0.3801,6,65
+c039f5aceb093537,2027-01-02,Most Wanted,Mystery,34.56,25.14,0.3747,13,32
+ff6bb30dd0c482a6,2027-01-02,The Husband's Secret,Fiction,55.05,40.17,0.3704,7,65
+85b2176b3b194030,2027-01-02,Robin War,Sequential Art,49.57,36.43,0.3607,14,75
+c5f91eb481427dc5,2027-01-02,When I'm Gone,Fiction,54.62,40.17,0.3597,8,65
+09b6cc87e62c2c58,2027-01-02,Danganronpa Volume 1,Sequential Art,49.52,36.43,0.3593,15,75
+746029796363aa51,2027-01-02,Nightstruck: A Novel,Young Adult,48.18,35.665,0.3509,12,54
+ffdc825785c0ede8,2027-01-02,Art Ops Vol. 1,Sequential Art,48.59,36.43,0.3338,16,75
+8ec14b1576cb7cb5,2027-01-02,The Power of Now: A Guide to Spiritual Enlightenment,Nonfiction,42.94,32.269999999999996,0.3306,28,110
+edb3097e71330040,2027-01-02,Finders Keepers (Bill Hodges Trilogy #2),Fiction,53.24,40.17,0.3254,9,65
+bbf1ea50be8008ab,2027-01-02,I Will Find You,Nonfiction,42.77,32.269999999999996,0.3254,29,110
+aba2db9afb1469c7,2027-01-02,Until Friday Night (The Field Party #1),Young Adult,47.2,35.665,0.3234,13,54
+e75f3ae1da1cc652,2027-01-02,"Will Grayson, Will Grayson (Will Grayson, Will Grayson)",Young Adult,47.1,35.665,0.3206,14,54
+c6a29d6df8de968c,2027-01-02,Furiously Happy: A Funny Book About Horrible Things,Nonfiction,42.54,32.269999999999996,0.3183,30,110
+d4a29356fc992879,2027-01-02,It's Never Too Late to Begin Again: Discovering Creativity and Meaning at Midlife and Beyond,Nonfiction,42.48,32.269999999999996,0.3164,31,110
+3e42ac0f4d43320f,2027-01-02,The New Guy (and Other Senior Year Distractions),Young Adult,46.9,35.665,0.315,15,54
+081305e6df719dff,2027-01-02,The Testament of Mary,Fiction,52.65,40.17,0.3107,10,65
+d170b5a0da46380e,2027-01-02,"Unseen City: The Majesty of Pigeons, the Discreet Charm of Snails & Other Wonders of the Urban Wilderness",Nonfiction,42.24,32.269999999999996,0.309,32,110
+d01ac97e2b8947c2,2027-01-02,The Murder That Never Was (Forensic Instincts #5),Fiction,52.57,40.17,0.3087,11,65
+ba54932df84e8cea,2027-01-02,Library of Souls (Miss Peregrine’s Peculiar Children #3),Young Adult,46.52,35.665,0.3044,16,54
+830fb3967c74866d,2027-01-02,Shtum,Fiction,52.31,40.17,0.3022,12,65
+b63ea3f7a57ae099,2027-01-02,Stars Above (The Lunar Chronicles #4.5),Young Adult,46.33,35.665,0.299,17,54
+c82a3e358c773c73,2027-01-02,"Rat Queens, Vol. 3: Demons (Rat Queens (Collected Editions) #11-15)",Sequential Art,47.19,36.43,0.2954,17,75
+34c0d7c4ee5650af,2027-01-02,The Year of Magical Thinking,Nonfiction,41.73,32.269999999999996,0.2932,33,110
+860318b8e244f39c,2027-01-02,Black Flags: The Rise of ISIS,Nonfiction,41.67,32.269999999999996,0.2913,34,110
+11809b1d323b3057,2027-01-02,orange: The Complete Collection 1 (orange: The Complete Collection #1),Sequential Art,47.04,36.43,0.2912,18,75
+c9782ad2a0ed9331,2027-01-02,Crazy Rich Asians (Crazy Rich Asians #1),Fiction,51.65,40.17,0.2858,13,65
+4c28def39d850cdf,2027-01-02,Worlds Elsewhere: Journeys Around Shakespeare’s Globe,Nonfiction,41.48,32.269999999999996,0.2854,35,110
+cedf82b5086e4691,2027-01-02,The Natural History of Us (The Fine Art of Pretending #2),Young Adult,45.84,35.665,0.2853,18,54
+8ceb5c6aed2c5f8b,2027-01-02,While You Were Mine,Historical Fiction,40.24,31.340000000000003,0.284,7,26
+3cdca3b4a93980f5,2027-01-02,"Rat Queens, Vol. 1: Sass & Sorcery (Rat Queens (Collected Editions) #1-5)",Sequential Art,46.74,36.43,0.283,19,75
+87b0615b6e1f4d7b,2027-01-02,Spark Joy: An Illustrated Master Class on the Art of Organizing and Tidying Up,Nonfiction,41.35,32.269999999999996,0.2814,36,110
+8fff1084aa085a13,2027-01-02,"Fruits Basket, Vol. 4 (Fruits Basket #4)",Sequential Art,46.57,36.43,0.2783,20,75
+cb65e49993db9a93,2027-01-02,Notes from a Small Island (Notes From a Small Island #1),Nonfiction,41.06,32.269999999999996,0.2724,37,110
+4f283dfcbeccc0d4,2027-01-02,The High Mountains of Portugal,Fiction,50.85,40.17,0.2659,14,65
+8d455c7539795d2a,2027-01-02,"We Love You, Charlie Freeman",Fiction,50.61,40.17,0.2599,15,65
+1c929cfd16b71907,2027-01-02,Scarlett Epstein Hates It Here,Young Adult,44.72,35.665,0.2539,19,54
+0651062381f0636a,2027-01-02,The Regional Office Is Under Attack!,Fiction,50.29,40.17,0.2519,16,65
+384c7d41d5ffe9d1,2027-01-02,"Girl, Interrupted",Nonfiction,40.32,32.269999999999996,0.2495,38,110
+6514add13c82b115,2027-01-02,The Tumor,Nonfiction,40.29,32.269999999999996,0.2485,39,110
+b69c852e7e3956af,2027-01-02,When Breath Becomes Air,Nonfiction,40.17,32.269999999999996,0.2448,40,110
+89cad3f37c9ce226,2027-01-02,"Rise of the Rocket Girls: The Women Who Propelled Us, from Missiles to the Moon to Mars",Nonfiction,39.92,32.269999999999996,0.2371,41,110
+a2475a245c9907c4,2027-01-02,Smarter Faster Better: The Secrets of Being Productive in Life and Business,Nonfiction,39.69,32.269999999999996,0.2299,42,110
+6957f44c3847a760,2027-01-02,Soumission,Fiction,49.4,40.17,0.2298,17,65
+0ce8075fab4a2b5b,2027-01-02,Legend (Legend #1),Young Adult,43.85,35.665,0.2295,20,54
+b12b89017878a60d,2027-01-02,Private Paris (Private #10),Fiction,49.08,40.17,0.2218,18,65
+209adad1015af86f,2027-01-02,The Omnivore's Dilemma: A Natural History of Four Meals,Nonfiction,39.31,32.269999999999996,0.2182,43,110
+4f6985aca357ae09,2027-01-02,"Grayson, Vol 3: Nemesis (Grayson #3)",Sequential Art,44.37,36.43,0.218,21,75
+460089f796fb3f82,2027-01-02,"Lumberjanes, Vol. 2: Friendship to the Max (Lumberjanes #5-8)",Sequential Art,44.36,36.43,0.2177,22,75
+a9d7b75461084a26,2027-01-02,11/22/63,Fiction,48.69,40.17,0.2121,19,65
+50d5a7b861ed1c54,2027-01-02,Tell Me Three Things,Young Adult,42.71,35.665,0.1975,21,54
+63343e287971bb0c,2027-01-02,A Paris Apartment,Historical Fiction,37.28,31.340000000000003,0.1895,8,26
+d5f5a122a593b580,2027-01-02,"Fruits Basket, Vol. 3 (Fruits Basket #3)",Sequential Art,43.27,36.43,0.1878,23,75
+ad84f18659e6bfe2,2027-01-02,The Firm,Fiction,47.71,40.17,0.1877,20,65
+6fe02600f322a0a9,2027-01-02,"Hawkeye, Vol. 1: My Life as a Weapon (Hawkeye #1)",Sequential Art,43.17,36.43,0.185,24,75
+9287e238d7c3b06e,2027-01-02,The House by the Lake,Historical Fiction,37.1,31.340000000000003,0.1838,9,26
+984b3b6e7479b571,2027-01-02,Golden (Heart of Dread #3),Young Adult,42.18,35.665,0.1827,22,54
+60369d96b7b80869,2027-01-02,Where She Went (If I Stay #2),Young Adult,42.09,35.665,0.1801,23,54
+e6635f5b0a2c78db,2027-01-02,The Invention of Wings,Historical Fiction,36.41,31.340000000000003,0.1618,10,26
+5bc1fbccfbf2355c,2027-01-02,The Art of Not Breathing,Young Adult,41.37,35.665,0.16,24,54
+16ef91b9d827859c,2027-01-02,Buying In: The Secret Dialogue Between What We Buy and Who We Are,Nonfiction,37.38,32.269999999999996,0.1584,44,110
+acd86a5426e21ca0,2027-01-02,The Gutsy Girl: Escapades for Your Life of Epic Adventure,Nonfiction,37.33,32.269999999999996,0.1568,45,110
+dd047728de72ad62,2027-01-02,The Artist's Way: A Spiritual Path to Higher Creativity,Nonfiction,37.21,32.269999999999996,0.1531,46,110
